@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Meu Trabalho Final</string>
+    <string name="descricao_obrigatoria">descrição é obrigatoria\n</string>
+    <string name="valor">valor</string>
+    <string name="data">data</string>
+    <string name="paga">paga</string>
+    <string name="despesa">despesa</string>
+    <string name="receita">receita</string>
+    <string name="descricao">descrição</string>
+    <string name="salvar">salvar</string>
+    <string name="excluir">excluir</string>
+    <string name="voltar">voltar</string>
+    <string name="editar_lancamento">editar_lancamento</string>
+    <string name="novo_lancamento">novo_lancamento</string>
+    <string name="carregando">carregando</string>
+    <string name="erro_ao_carregar">erro_ao_carregar</string>
+    <string name="aguarde_um_momento_e_tente_novamente">aguarde_um_momento_e_tente_novamente</string>
+    <string name="tentar_novamente">tentar_novamente</string>
+    <string name="adicionar">adicionar</string>
+    <string name="lancamentos">lancamentos</string>
+    <string name="atualizar">atualizar</string>
+    <string name="lista_vazia_title">lista_vazia_title</string>
+    <string name="lista_vazia_subtitle">lista_vazia_subtitle</string>
+    <string name="saldo">saldo</string>
+    <string name="previsao">previsao</string>
+    <string name="confirmar">confirmar</string>
+    <string name="cancelar">cancelar</string>
+    <string name="ok">ok</string>
+    <string name="descriçao_obrigatoria">descriçao_obrigatoria</string>
+    <string name="atencao">atencao</string>
+    <string name="confirmar_exclusao">confirmar_excluzao</string>
+    <string name="valor_obrigatorio">valor_obrigatorio</string>
+    <string name="erro_ao_salvar">erro_ao_salvar</string>
+</resources>
